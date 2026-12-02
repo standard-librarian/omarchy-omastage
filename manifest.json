@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "standard-librarian.omastage",
+  "name": "OmaStage",
+  "version": "1.0.0",
+  "author": "standard-librarian",
+  "description": "Visual project workspace snapshots and session switcher for Hyprland with terminal working-directory awareness",
+  "kinds": [
+    "overlay",
+    "service"
+  ],
+  "keepLoaded": true,
+  "entryPoints": {
+    "overlay": "Overlay.qml",
+    "service": "Service.qml"
+  }
+}
